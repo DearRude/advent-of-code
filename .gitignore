@@ -1,4 +1,9 @@
 go.mod
 go.sum
+node_modules
+package.json
+package-lock.json
+tsconfig.json
+.vscode
 
 **/input.txt
